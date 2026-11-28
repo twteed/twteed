@@ -54,6 +54,16 @@ Currently deepening my work in applied ML, with a focus on retrieval-augmented g
 
 ---
 
+## 📂 Projects
+
+| Repo | What it does | Stack |
+|------|--------------|-------|
+| [hybrid-rag](https://github.com/twteed/hybrid-rag) | Routes questions to text-to-SQL, vector search, or both with a LangGraph state graph. Generated SQL is validated and then run read-only through an SQLite authorizer. Includes custom retrieval metrics and JSONL query tracing. | LangChain, LangGraph, SQLAlchemy, ChromaDB, Ollama |
+| [RAG-Evaluation-Bench](https://github.com/twteed/RAG-Evaluation-Bench) | Benchmarks naive, semantic-chunking, and agentic RAG strategies on standard datasets, scoring faithfulness, relevance, correctness, and latency. | Python, BM25 + vector hybrid retrieval, LLM-as-judge |
+| [airflow-ml-pipeline](https://github.com/twteed/airflow-ml-pipeline) | End-to-end churn-prediction pipeline orchestrated by Airflow: ingestion and validation, feature engineering, tuned training, champion/challenger evaluation, SHAP explainability, and a serving API. | Airflow, scikit-learn, XGBoost, MLflow, Docker |
+
+---
+
 ## 📬 Let's Connect
 
 Open to collaborating on MLOps tooling, RAG systems, or anything at the intersection of data engineering and ML infrastructure.
